@@ -9,14 +9,14 @@
 :root{--bg:#f5f2ed;--paper:#fffdfa;--ink:#272622;--muted:#77736b;--line:#e8e1d7;--accent:#526b57;--accent-dark:#405544;--soft:#e9eee8;--shadow:0 12px 34px rgba(49,43,32,.07)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
 header{padding:28px 5vw 24px;background:#e9e6dd;border-bottom:1px solid #ddd7cb}.head{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px}.brand{font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--accent-dark);font-weight:800}.hero h1{font:500 clamp(27px,4vw,42px)/1.12 Georgia,serif;margin:10px 0 7px}.hero p{margin:0;color:#6e6a61}.version{border:1px solid #cfc8ba;border-radius:30px;padding:7px 12px;color:#625e55;font-size:12px;white-space:nowrap}
-main{max-width:1180px;margin:28px auto;padding:0 22px 48px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(330px,.95fr);gap:22px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:var(--shadow)}h2{font:500 23px Georgia,serif;margin:0 0 5px}.sub{font-size:13px;color:var(--muted);margin:0 0 20px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:12px;font-weight:700;color:#5c584f}input,select,textarea{width:100%;border:1px solid #ddd6ca;background:#fff;border-radius:9px;padding:11px 12px;color:var(--ink);font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:#849986;box-shadow:0 0 0 3px #e9eee8}textarea{min-height:82px;resize:vertical}.hint{font-size:11px;color:#8b867d}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:19px}.btn{border:0;border-radius:9px;padding:11px 15px;font:700 13px inherit;cursor:pointer;transition:.15s}.btn.primary{background:var(--accent);color:white}.btn.primary:hover{background:var(--accent-dark)}.btn.secondary{background:var(--soft);color:#3e5141}.btn.ghost{background:transparent;border:1px solid var(--line);color:#5f5a51}.btn:focus-visible{outline:3px solid #b5c7b6;outline-offset:2px}.preview-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.live{font-size:11px;color:var(--accent);font-weight:700}.product-card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.photo-area{height:245px;position:relative;background:linear-gradient(135deg,#e8e2d8,#f7f3eb 55%,#d8d1c5);display:flex;align-items:center;justify-content:center;overflow:hidden}.photo-placeholder{display:flex;align-items:center;justify-content:center;flex-direction:column;color:#8b8376;text-align:center;padding:20px}.photo-placeholder span{display:block;font-size:12px;margin-top:6px}.photo-preview{display:none;width:100%;height:100%;object-fit:contain;background:#f4f0e8;transform:scale(1);transform-origin:center center;transition:transform .28s ease;cursor:zoom-in}.photo-area.is-zoomed .photo-preview{transform:scale(1.55);cursor:zoom-out}.detail-preview,.detail-caption{pointer-events:none}@media(hover:none){.photo-area.is-zoomed .photo-preview{transform:scale(1)}}.photo-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.photo-tools .btn{padding:9px 12px}.photo-help{font-size:11px;color:#8b867d;align-self:center}.detail-preview{display:none;position:absolute;right:20px;bottom:18px;width:150px;height:150px;border:3px solid #fffdfa;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(82,107,87,.22),0 9px 26px rgba(30,25,18,.25);background:#eee8de;z-index:2}.detail-caption{display:none;position:absolute;right:30px;bottom:174px;z-index:3;padding:5px 10px;border-radius:20px;background:rgba(255,253,250,.94);color:#526b57;font-size:10px;font-weight:800;letter-spacing:.08em;box-shadow:0 3px 12px rgba(30,25,18,.10)}.product-body{padding:20px}.eyebrow{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);font-weight:800}.product-body h3{font:500 25px/1.15 Georgia,serif;margin:8px 0 10px}.description{color:#5f5b53;font-size:13px;white-space:pre-line}.specs{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.chip{background:#f2f0eb;border-radius:30px;padding:6px 10px;font-size:11px;color:#5e5a52}.output{margin-top:17px}.output label{display:block;margin-bottom:7px}.output textarea{min-height:145px;font-size:13px}.note{font-size:11px;color:#8a857c;margin-top:13px}.toast{min-height:18px;color:var(--accent);font-size:12px;margin-top:8px}
+main{max-width:1180px;margin:28px auto;padding:0 22px 48px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(330px,.95fr);gap:22px}.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:var(--shadow)}h2{font:500 23px Georgia,serif;margin:0 0 5px}.sub{font-size:13px;color:var(--muted);margin:0 0 20px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label{font-size:12px;font-weight:700;color:#5c584f}input,select,textarea{width:100%;border:1px solid #ddd6ca;background:#fff;border-radius:9px;padding:11px 12px;color:var(--ink);font:inherit;outline:none}input:focus,select:focus,textarea:focus{border-color:#849986;box-shadow:0 0 0 3px #e9eee8}textarea{min-height:82px;resize:vertical}.hint{font-size:11px;color:#8b867d}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:19px}.btn{border:0;border-radius:9px;padding:11px 15px;font:700 13px inherit;cursor:pointer;transition:.15s}.btn.primary{background:var(--accent);color:white}.btn.primary:hover{background:var(--accent-dark)}.btn.secondary{background:var(--soft);color:#3e5141}.btn.ghost{background:transparent;border:1px solid var(--line);color:#5f5a51}.btn:disabled{opacity:.45;cursor:not-allowed}.btn:focus-visible{outline:3px solid #b5c7b6;outline-offset:2px}.preview-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}.live{font-size:11px;color:var(--accent);font-weight:700}.product-card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.photo-area{height:245px;position:relative;background:linear-gradient(135deg,#e8e2d8,#f7f3eb 55%,#d8d1c5);display:flex;align-items:center;justify-content:center;overflow:hidden}.photo-placeholder{display:flex;align-items:center;justify-content:center;flex-direction:column;color:#8b8376;text-align:center;padding:20px}.photo-placeholder span{display:block;font-size:12px;margin-top:6px}.photo-preview{display:none;width:100%;height:100%;object-fit:contain;background:#f4f0e8;transform:scale(1);transform-origin:center center;transition:transform .28s ease;cursor:zoom-in}.photo-area.is-zoomed .photo-preview{transform:scale(1.55);cursor:zoom-out}.detail-preview,.detail-caption{pointer-events:none}@media(hover:none){.photo-area.is-zoomed .photo-preview{transform:scale(1)}}.photo-tools{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.photo-tools .btn{padding:9px 12px}.photo-help{font-size:11px;color:#8b867d;align-self:center}.detail-preview{display:none;position:absolute;right:20px;bottom:18px;width:150px;height:150px;border:3px solid #fffdfa;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1px rgba(82,107,87,.22),0 9px 26px rgba(30,25,18,.25);background:#eee8de;z-index:2}.detail-caption{display:none;position:absolute;right:30px;bottom:174px;z-index:3;padding:5px 10px;border-radius:20px;background:rgba(255,253,250,.94);color:#526b57;font-size:10px;font-weight:800;letter-spacing:.08em;box-shadow:0 3px 12px rgba(30,25,18,.10)}.product-body{padding:20px}.eyebrow{font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);font-weight:800}.product-body h3{font:500 25px/1.15 Georgia,serif;margin:8px 0 10px}.description{color:#5f5b53;font-size:13px;white-space:pre-line}.specs{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.chip{background:#f2f0eb;border-radius:30px;padding:6px 10px;font-size:11px;color:#5e5a52}.output{margin-top:17px}.output label{display:block;margin-bottom:7px}.output textarea{min-height:145px;font-size:13px}.note{font-size:11px;color:#8a857c;margin-top:13px}.toast{min-height:18px;color:var(--accent);font-size:12px;margin-top:8px}
 footer{max-width:1180px;margin:0 auto;padding:0 22px 28px;color:#817c72;font-size:12px}
 @media(max-width:800px){main{grid-template-columns:1fr;margin-top:18px}.head{align-items:flex-start}.grid{grid-template-columns:1fr 1fr}}
 @media(max-width:480px){.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.panel{padding:17px}header{padding:22px 20px}.version{display:none}}
 </style>
 </head>
 <body>
-<header><div class="head"><div class="hero"><div class="brand">Product Card Studio</div><h1>Карточка товара — легко и красиво</h1><p>Заполни характеристики и получи готовое описание для каталога или магазина.</p></div><div class="version">Бесплатно · Версия 4.2</div></div></header>
+<header><div class="head"><div class="hero"><div class="brand">Product Card Studio</div><h1>Карточка товара — легко и красиво</h1><p>Заполни характеристики и получи готовое описание для каталога или магазина.</p></div><div class="version">Бесплатно · Версия 4.3</div></div></header>
 <main>
 <section class="panel" aria-labelledby="form-title">
 <h2 id="form-title">Данные товара</h2><p class="sub">Заполни известные поля. Остальное можно оставить пустым.</p>
@@ -36,7 +36,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 22px 28px;color:#817c72;font-siz
 <section class="panel" aria-labelledby="preview-title">
 <div class="preview-top"><div><h2 id="preview-title">Предварительный просмотр</h2><p class="sub" style="margin:5px 0 0">Так будет выглядеть твоя карточка.</p></div><span class="live">● ОБНОВЛЯЕТСЯ</span></div>
 <div class="photo-tools"><label class="btn secondary" for="photoInput">Загрузить фотографию</label><input id="photoInput" type="file" accept="image/*" hidden><button class="btn ghost" id="removePhoto" type="button">Убрать фото</button><span class="photo-help">Фото используются только в этой вкладке.</span><label class="btn secondary" for="detailPhotoInput">Добавить крупный фрагмент</label><input id="detailPhotoInput" type="file" accept="image/*" hidden><button class="btn ghost" id="removeDetailPhoto" type="button">Убрать фрагмент</button></div><div class="product-card"><div class="photo-area"><div class="photo-placeholder" id="photoPlaceholder">Место для фотографии товара<span>Выбери фото товара с компьютера</span></div><img class="photo-preview" id="photoPreview" alt="Фотография товара"><img class="detail-preview" id="detailPreview" alt="Увеличенный фрагмент текстуры товара"><span class="detail-caption" id="detailCaption">ДЕТАЛИ ТЕКСТУРЫ</span></div><div class="product-body"><div class="eyebrow" id="previewCategory">КОВЕР</div><h3 id="previewName">Ковер Лофт</h3><p class="description" id="previewDescription">Стильный ковёр с мягкой фактурой — уютное дополнение интерьера.</p><div class="specs" id="previewSpecs"></div></div></div>
-<div class="output"><label for="generatedText">Готовое описание для копирования</label><textarea id="generatedText" readonly></textarea><div class="actions"><button class="btn primary" id="copy" type="button">Копировать текст</button><button class="btn secondary" id="download" type="button">Скачать .txt</button><button class="btn ghost" id="export" type="button">Скачать данные .json</button><button class="btn secondary" id="exportPng" type="button">Скачать карточку PNG</button></div></div>
+<div class="output"><label for="generatedText">Готовое описание для копирования</label><textarea id="generatedText" readonly></textarea><div class="actions"><button class="btn primary" id="copy" type="button">Копировать текст</button><button class="btn secondary" id="download" type="button">Скачать .txt</button><button class="btn ghost" id="export" type="button">Скачать данные .json</button><button class="btn secondary" id="exportPng" type="button">Скачать карточку PNG</button><button class="btn ghost" id="downloadDetail" type="button" disabled>Скачать фрагмент</button><button class="btn secondary" id="exportInteractive" type="button">Скачать интерактивную карточку</button></div></div>
 <p class="note">Совет: проверь описание перед публикацией. Программа не придумывает характеристики, которых нет в заполненных полях.</p>
 </section>
 </main>
@@ -46,6 +46,7 @@ const $ = id => document.getElementById(id);
 const fields = ['name','category','size','material','pile','color','tone','features','extra'];
 let selectedPhoto = null;
 let selectedDetailPhoto = null;
+let selectedDetailFile = null;
 const clean = value => value.trim();
 function data(){const result={};fields.forEach(id=>result[id]=clean($(id).value));return result;}
 function makeDescription(d){
@@ -103,13 +104,15 @@ $('detailPhotoInput').addEventListener('change',event=>{
  if(!file.type.startsWith('image/')){$('status').textContent='Пожалуйста, выбери файл изображения.';return;}
  if(selectedDetailPhoto)URL.revokeObjectURL(selectedDetailPhoto);
  selectedDetailPhoto=URL.createObjectURL(file);
+ selectedDetailFile=file;
+ $('downloadDetail').disabled=false;
  $('detailPreview').src=selectedDetailPhoto;
  $('detailPreview').style.display='block';$('detailCaption').style.display='block';
  $('status').textContent='Крупный фрагмент добавлен в круг.';
 });
 $('removeDetailPhoto').addEventListener('click',()=>{
  if(selectedDetailPhoto)URL.revokeObjectURL(selectedDetailPhoto);
- selectedDetailPhoto=null;$('detailPreview').removeAttribute('src');$('detailPreview').style.display='none';$('detailCaption').style.display='none';
+ selectedDetailPhoto=null;selectedDetailFile=null;$('downloadDetail').disabled=true;$('detailPreview').removeAttribute('src');$('detailPreview').style.display='none';$('detailCaption').style.display='none';
  $('detailPhotoInput').value='';
  $('status').textContent='Крупный фрагмент убран.';
 });
@@ -170,6 +173,64 @@ function drawWrapped(ctx,text,x,y,maxWidth,lineHeight,maxLines){
  if(line&&count<maxLines){ctx.fillText(line,x,y);return y+lineHeight;}
  return y+lineHeight;
 }
+
+function fileAsDataURL(file){
+ return new Promise((resolve,reject)=>{
+  const reader=new FileReader();
+  reader.onload=()=>resolve(reader.result);
+  reader.onerror=()=>reject(new Error('Не удалось прочитать изображение'));
+  reader.readAsDataURL(file);
+ });
+}
+$('downloadDetail').addEventListener('click',()=>{
+ if(!selectedDetailFile){$('status').textContent='Сначала добавь крупный фрагмент.';return;}
+ const url=URL.createObjectURL(selectedDetailFile);
+ const a=document.createElement('a');a.href=url;
+ const ext=(selectedDetailFile.name.split('.').pop()||'png').replace(/[^a-z0-9]/gi,'').toLowerCase()||'png';
+ a.download=`fragment-tekstury.${ext}`;a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),1500);
+ $('status').textContent='Исходный крупный фрагмент скачан без потери качества.';
+});
+$('exportInteractive').addEventListener('click',async()=>{
+ try{
+  const d=data();
+  const mainData=selectedPhoto?await fileAsDataURL($('photoInput').files[0]):'';
+  const detailData=selectedDetailFile?await fileAsDataURL(selectedDetailFile):'';
+  const safe=value=>String(value??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+  const description=makeDescription(d);
+  const chips=[d.size,d.material,d.pile?`Ворс ${d.pile}`:'',d.color].filter(Boolean);
+  const payload=JSON.stringify({name:d.name||'Название товара',category:d.category||'Товар',description,chips,mainData,detailData}).replace(/</g,'\\u003c');
+  const html=`<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${safe(d.name||'Карточка товара')}</title>
+<style>
+*{box-sizing:border-box}body{margin:0;padding:28px;background:#f5f2ed;color:#272622;font:16px/1.55 Inter,Arial,sans-serif}
+.card{max-width:900px;margin:auto;background:#fffdfa;border:1px solid #e8e1d7;border-radius:22px;padding:28px;box-shadow:0 12px 34px #312b2012}
+.brand{font-size:13px;font-weight:800;letter-spacing:.14em;color:#526b57}.photo{height:min(62vw,560px);min-height:260px;margin:22px 0;position:relative;overflow:hidden;border-radius:14px;background:#e9e6dd;display:flex;align-items:center;justify-content:center}
+.main{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;cursor:zoom-in;transition:transform .22s ease;transform:scale(1);transform-origin:center}
+.photo.zoomed .main{transform:scale(2);cursor:zoom-out}.detail{position:absolute;right:18px;bottom:16px;width:clamp(100px,19vw,170px);aspect-ratio:1;border:2px solid #fffdfa;border-radius:50%;object-fit:cover;box-shadow:0 5px 20px #0003;background:#eee8de}
+h1{font:500 clamp(30px,5vw,44px)/1.15 Georgia,serif;margin:10px 0 18px}.category{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#526b57;font-weight:800}
+.desc{white-space:pre-line;color:#5f5b53}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chip{background:#f2f0eb;border-radius:30px;padding:6px 11px;font-size:12px;color:#5e5a52}
+.hint{font-size:12px;color:#817c72;margin-top:10px}@media(max-width:560px){body{padding:12px}.card{padding:17px}.photo{min-height:230px}}
+</style></head><body><article class="card"><div class="brand">PRODUCT CARD</div><div class="photo" id="photo">
+${mainData?`<img class="main" id="mainPhoto" src="${mainData}" alt="${safe(d.name||'Фотография товара')}">`:'<div>Фотография товара не добавлена</div>'}
+${detailData?`<img class="detail" src="${detailData}" alt="Увеличенный фрагмент фактуры">`:''}
+</div><div class="category">${safe(d.category||'Товар')}</div><h1>${safe(d.name||'Название товара')}</h1><p class="desc">${safe(description)}</p><div class="chips">${chips.map(x=>`<span class="chip">${safe(x)}</span>`).join('')}</div><p class="hint">Наведите курсор на фотографию или нажмите на неё, чтобы увеличить.</p></article>
+<script>
+const area=document.getElementById('photo'),img=document.getElementById('mainPhoto');
+if(img){
+ img.addEventListener('mousemove',e=>{const r=img.getBoundingClientRect();img.style.transformOrigin=((e.clientX-r.left)/r.width*100)+'% '+((e.clientY-r.top)/r.height*100)+'%';});
+ img.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches)area.classList.add('zoomed');});
+ img.addEventListener('mouseleave',()=>{area.classList.remove('zoomed');img.style.transformOrigin='center';});
+ img.addEventListener('click',()=>{if(!matchMedia('(hover:hover)').matches)area.classList.toggle('zoomed');});
+}
+<\/script></body></html>`;
+  const blob=new Blob([html],{type:'text/html;charset=utf-8'});
+  downloadBlob(blob,'interactive-product-card.html');
+  $('status').textContent='Интерактивная карточка скачана. Открой HTML-файл в браузере или размести его на сайте.';
+ }catch(error){$('status').textContent='Не удалось создать интерактивную карточку. Проверь загруженные фотографии.';}
+});
+
 $('generate').addEventListener('click',()=>{render();$('status').textContent='Описание создано. Проверь характеристики перед публикацией.';});
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('generatedText').value);$('status').textContent='Текст скопирован в буфер обмена.';}catch(e){$('generatedText').select();document.execCommand('copy');$('status').textContent='Текст выделен или скопирован. Если нужно, нажми Ctrl+C.';}});
 $('download').addEventListener('click',()=>{const blob=new Blob([$('generatedText').value],{type:'text/plain;charset=utf-8'});downloadBlob(blob,'opisanie-tovara.txt');});
