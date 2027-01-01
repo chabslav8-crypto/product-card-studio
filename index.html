@@ -16,7 +16,7 @@ footer{max-width:1180px;margin:0 auto;padding:0 22px 28px;color:#817c72;font-siz
 </style>
 </head>
 <body>
-<header><div class="head"><div class="hero"><div class="brand">Product Card Studio</div><h1>Карточка товара — легко и красиво</h1><p>Заполни характеристики и получи готовое описание для каталога или магазина.</p></div><div class="version">Бесплатно · Версия 4.3</div></div></header>
+<header><div class="head"><div class="hero"><div class="brand">Product Card Studio</div><h1>Карточка товара — легко и красиво</h1><p>Заполни характеристики и получи готовое описание для каталога или магазина.</p></div><div class="version">Бесплатно · Версия 5.0</div></div></header>
 <main>
 <section class="panel" aria-labelledby="form-title">
 <h2 id="form-title">Данные товара</h2><p class="sub">Заполни известные поля. Остальное можно оставить пустым.</p>
@@ -35,9 +35,9 @@ footer{max-width:1180px;margin:0 auto;padding:0 22px 28px;color:#817c72;font-siz
 </section>
 <section class="panel" aria-labelledby="preview-title">
 <div class="preview-top"><div><h2 id="preview-title">Предварительный просмотр</h2><p class="sub" style="margin:5px 0 0">Так будет выглядеть твоя карточка.</p></div><span class="live">● ОБНОВЛЯЕТСЯ</span></div>
-<div class="photo-tools"><label class="btn secondary" for="photoInput">Загрузить фотографию</label><input id="photoInput" type="file" accept="image/*" hidden><button class="btn ghost" id="removePhoto" type="button">Убрать фото</button><span class="photo-help">Фото используются только в этой вкладке.</span><label class="btn secondary" for="detailPhotoInput">Добавить крупный фрагмент</label><input id="detailPhotoInput" type="file" accept="image/*" hidden><button class="btn ghost" id="removeDetailPhoto" type="button">Убрать фрагмент</button></div><div class="product-card"><div class="photo-area"><div class="photo-placeholder" id="photoPlaceholder">Место для фотографии товара<span>Выбери фото товара с компьютера</span></div><img class="photo-preview" id="photoPreview" alt="Фотография товара"><img class="detail-preview" id="detailPreview" alt="Увеличенный фрагмент текстуры товара"><span class="detail-caption" id="detailCaption">ДЕТАЛИ ТЕКСТУРЫ</span></div><div class="product-body"><div class="eyebrow" id="previewCategory">КОВЕР</div><h3 id="previewName">Ковер Лофт</h3><p class="description" id="previewDescription">Стильный ковёр с мягкой фактурой — уютное дополнение интерьера.</p><div class="specs" id="previewSpecs"></div></div></div>
-<div class="output"><label for="generatedText">Готовое описание для копирования</label><textarea id="generatedText" readonly></textarea><div class="actions"><button class="btn primary" id="copy" type="button">Копировать текст</button><button class="btn secondary" id="download" type="button">Скачать .txt</button><button class="btn ghost" id="export" type="button">Скачать данные .json</button><button class="btn secondary" id="exportPng" type="button">Скачать карточку PNG</button><button class="btn ghost" id="downloadDetail" type="button" disabled>Скачать фрагмент</button><button class="btn secondary" id="exportInteractive" type="button">Скачать интерактивную карточку</button></div></div>
-<p class="note">Совет: проверь описание перед публикацией. Программа не придумывает характеристики, которых нет в заполненных полях.</p>
+<div class="field full" style="margin:12px 0 16px"><label for="marketplace">Площадка для подготовки карточки</label><select id="marketplace"><option value="both">Wildberries + Ozon</option><option value="wb">Wildberries</option><option value="ozon">Ozon</option><option value="universal">Универсальная карточка</option></select><div class="hint" id="marketHint">Экспорт изображения 1200 × 1600 px (3:4), подходит как универсальный вертикальный исходник. Перед загрузкой проверь актуальные правила своей категории.</div></div><div class="photo-tools"><label class="btn secondary" for="photoInput">Загрузить фотографию</label><input id="photoInput" type="file" accept="image/*" hidden><button class="btn ghost" id="removePhoto" type="button">Убрать фото</button><span class="photo-help">Фото используются только в этой вкладке.</span><label class="btn secondary" for="detailPhotoInput">Добавить крупный фрагмент</label><input id="detailPhotoInput" type="file" accept="image/*" hidden><button class="btn ghost" id="removeDetailPhoto" type="button">Убрать фрагмент</button></div><div class="product-card"><div class="photo-area"><div class="photo-placeholder" id="photoPlaceholder">Место для фотографии товара<span>Выбери фото товара с компьютера</span></div><img class="photo-preview" id="photoPreview" alt="Фотография товара"><img class="detail-preview" id="detailPreview" alt="Увеличенный фрагмент текстуры товара"><span class="detail-caption" id="detailCaption">ДЕТАЛИ ТЕКСТУРЫ</span></div><div class="product-body"><div class="eyebrow" id="previewCategory">КОВЕР</div><h3 id="previewName">Ковер Лофт</h3><p class="description" id="previewDescription">Стильный ковёр с мягкой фактурой — уютное дополнение интерьера.</p><div class="specs" id="previewSpecs"></div></div></div>
+<div class="output"><label for="generatedText">Готовое описание для копирования</label><textarea id="generatedText" readonly></textarea><div class="actions"><button class="btn primary" id="copy" type="button">Копировать текст</button><button class="btn secondary" id="download" type="button">Скачать .txt</button><button class="btn ghost" id="export" type="button">Скачать данные .json</button><button class="btn secondary" id="exportPng" type="button">Скачать карточку PNG (3:4)</button><button class="btn ghost" id="exportJpg" type="button">Скачать JPG</button><button class="btn ghost" id="downloadDetail" type="button" disabled>Скачать фрагмент</button><button class="btn secondary" id="exportInteractive" type="button">Скачать интерактивную карточку</button></div></div>
+<p class="note">Для маркетплейсов: главное фото должно точно показывать товар. Не добавляй неподтверждённые свойства, цены, контакты, QR-коды и обещания. Правила различаются по категориям и могут меняться — проверь их в кабинете продавца.</p>
 </section>
 </main>
 <footer>Product Card Studio · Бесплатный инструмент с открытым исходным кодом · Лицензия MIT</footer>
@@ -116,49 +116,66 @@ $('removeDetailPhoto').addEventListener('click',()=>{
  $('detailPhotoInput').value='';
  $('status').textContent='Крупный фрагмент убран.';
 });
-$('exportPng').addEventListener('click',async()=>{
+
+async function exportMarketplaceImage(format='image/png'){
  try{
-  const d=data();const canvas=document.createElement('canvas');canvas.width=1200;canvas.height=1500;
-  const ctx=canvas.getContext('2d');ctx.fillStyle='#f5f2ed';ctx.fillRect(0,0,1200,1500);
-  ctx.fillStyle='#fffdfa';roundRect(ctx,55,55,1090,1390,28);ctx.fill();
-  ctx.fillStyle='#526b57';ctx.font='700 22px Arial';ctx.fillText('PRODUCT CARD STUDIO',95,112);
-  ctx.fillStyle='#272622';ctx.font='48px Georgia';ctx.fillText('Карточка товара',95,180);
-  ctx.fillStyle='#e9e6dd';roundRect(ctx,95,215,1010,650,18);ctx.fill();
-  if(selectedPhoto){
-   const img=$('photoPreview');
-   const scale=Math.min(970/img.naturalWidth,610/img.naturalHeight);
-   const w=img.naturalWidth*scale,h=img.naturalHeight*scale;
-   ctx.drawImage(img,95+(1010-w)/2,235+(610-h)/2,w,h);
-  }else{
-   ctx.fillStyle='#817c72';ctx.font='28px Arial';ctx.textAlign='center';ctx.fillText('Фотография товара не добавлена',600,550);ctx.textAlign='left';
-  }
+  const d=data();
+  if(!selectedPhoto){$('status').textContent='Сначала загрузи главное фото товара.';return;}
+  const canvas=document.createElement('canvas');canvas.width=1200;canvas.height=1600;
+  const ctx=canvas.getContext('2d');
+  ctx.fillStyle='#f5f2ed';ctx.fillRect(0,0,1200,1600);
+  ctx.fillStyle='#fffdfa';roundRect(ctx,55,35,1090,1530,28);ctx.fill();
+  ctx.fillStyle='#526b57';ctx.font='700 22px Arial';ctx.fillText('PRODUCT CARD STUDIO',95,105);
+  ctx.fillStyle='#272622';ctx.font='48px Georgia';ctx.fillText('Карточка товара',95,170);
+  ctx.fillStyle='#e9e6dd';roundRect(ctx,95,205,1010,720,18);ctx.fill();
+  const img=$('photoPreview');
+  const scale=Math.min(970/img.naturalWidth,680/img.naturalHeight);
+  const w=img.naturalWidth*scale,h=img.naturalHeight*scale;
+  ctx.drawImage(img,95+(1010-w)/2,225+(680-h)/2,w,h);
   if(selectedDetailPhoto){
-   const detail=$('detailPreview');
-   const cx=985,cy=775,r=112;
+   const detail=$('detailPreview'),cx=985,cy=825,r=112;
    ctx.save();ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.closePath();ctx.clip();
-   const scale=Math.max((r*2)/detail.naturalWidth,(r*2)/detail.naturalHeight);
-   const dw=detail.naturalWidth*scale,dh=detail.naturalHeight*scale;
-   ctx.drawImage(detail,cx-dw/2,cy-dh/2,dw,dh);ctx.restore();
-   ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.lineWidth=7;ctx.strokeStyle='#fffdfa';ctx.stroke();ctx.beginPath();ctx.arc(cx,cy,r+7,0,Math.PI*2);ctx.lineWidth=2;ctx.strokeStyle='rgba(82,107,87,.28)';ctx.stroke();
+   const ds=Math.max((r*2)/detail.naturalWidth,(r*2)/detail.naturalHeight);
+   ctx.drawImage(detail,cx-detail.naturalWidth*ds/2,cy-detail.naturalHeight*ds/2,detail.naturalWidth*ds,detail.naturalHeight*ds);
+   ctx.restore();ctx.beginPath();ctx.arc(cx,cy,r,0,Math.PI*2);ctx.lineWidth=7;ctx.strokeStyle='#fffdfa';ctx.stroke();
+   ctx.beginPath();ctx.arc(cx,cy,r+7,0,Math.PI*2);ctx.lineWidth=2;ctx.strokeStyle='rgba(82,107,87,.28)';ctx.stroke();
   }
-  ctx.fillStyle='#526b57';ctx.font='700 20px Arial';ctx.fillText((d.category||'ТОВАР').toLocaleUpperCase('ru-RU'),95,925);
-  ctx.fillStyle='#272622';ctx.font='46px Georgia';drawWrapped(ctx,d.name||'Название товара',95,990,1000,55,2);
-  ctx.fillStyle='#5f5b53';ctx.font='24px Arial';const descEnd=drawWrapped(ctx,makeDescription(d),95,1085,1000,38,7);
-  let chipX=95,chipY=Math.max(1185,descEnd+30);
+  ctx.fillStyle='#526b57';ctx.font='700 20px Arial';ctx.fillText((d.category||'ТОВАР').toLocaleUpperCase('ru-RU'),95,990);
+  ctx.fillStyle='#272622';ctx.font='46px Georgia';drawWrapped(ctx,d.name||'Название товара',95,1050,1000,55,2);
+  ctx.fillStyle='#5f5b53';ctx.font='23px Arial';const descEnd=drawWrapped(ctx,makeDescription(d),95,1150,1000,35,5);
+  let chipX=95,chipY=Math.max(1365,descEnd+25);
   const exportChips=[d.size,d.material,d.pile?`Ворс ${d.pile}`:'',d.color].filter(Boolean);
   ctx.font='17px Arial';
   exportChips.forEach(label=>{
-   const width=ctx.measureText(label).width+30;
-   if(chipX+width>1100){chipX=95;chipY+=48;}
+   const width=Math.min(ctx.measureText(label).width+30,360);
+   if(chipX+width>1100){chipX=95;chipY+=46;}
    ctx.fillStyle='#f2f0eb';roundRect(ctx,chipX,chipY-25,width,36,18);ctx.fill();
    ctx.fillStyle='#5e5a52';ctx.fillText(label,chipX+15,chipY);
    chipX+=width+10;
   });
-  ctx.fillStyle='#817c72';ctx.font='18px Arial';ctx.fillText('Product Card Studio · Бесплатный инструмент',95,1430);
-  const blob=await new Promise(resolve=>canvas.toBlob(resolve,'image/png'));
-  if(!blob)throw new Error('PNG export failed');
-  downloadBlob(blob,'kartochka-tovara.png');$('status').textContent='PNG-карточка скачана.';
- }catch(error){$('status').textContent='Не удалось создать PNG. Попробуй другое изображение.';}
+  ctx.fillStyle='#817c72';ctx.font='16px Arial';ctx.fillText('Проверь характеристики и требования площадки перед публикацией',95,1515);
+  const mime=format==='image/jpeg'?'image/jpeg':'image/png';
+  const blob=await new Promise(resolve=>canvas.toBlob(resolve,mime,0.9));
+  if(!blob)throw new Error('Не удалось создать файл');
+  if(blob.size>10*1024*1024 && mime==='image/jpeg'){
+   $('status').textContent='Файл JPG получился больше 10 МБ. Попробуй уменьшить исходное фото.';return;
+  }
+  const platform=$('marketplace').value;
+  const suffix=platform==='wb'?'wildberries':platform==='ozon'?'ozon':platform==='both'?'wb-ozon':'universal';
+  downloadBlob(blob,`product-card-${suffix}-${mime==='image/jpeg'?'3x4.jpg':'3x4.png'}`);
+  $('status').textContent=`Карточка ${mime==='image/jpeg'?'JPG':'PNG'} 1200 × 1600 px (3:4) скачана. Размер файла: ${(blob.size/1024/1024).toFixed(2)} МБ.`;
+ }catch(error){$('status').textContent='Не удалось создать изображение. Попробуй другое фото.';}
+}
+$('exportPng').addEventListener('click',()=>exportMarketplaceImage('image/png'));
+$('exportJpg').addEventListener('click',()=>exportMarketplaceImage('image/jpeg'));
+$('marketplace').addEventListener('change',()=>{
+ const hints={
+  both:'Универсальный вертикальный исходник 1200 × 1600 px (3:4) для подготовки фото под обе площадки.',
+  wb:'Wildberries: фото JPG, PNG или WEBP; минимум 700 × 933 px, до 10 МБ. Экспорт 1200 × 1600 px.',
+  ozon:'Ozon: вертикальный формат 3:4; рекомендуемый размер 900 × 1200 px, до 10 МБ. Экспорт 1200 × 1600 px.',
+  universal:'Универсальный вертикальный исходник 1200 × 1600 px (3:4).'
+ };
+ $('marketHint').textContent=hints[$('marketplace').value];
 });
 function roundRect(ctx,x,y,w,h,r){ctx.beginPath();ctx.roundRect(x,y,w,h,r);}
 function drawWrapped(ctx,text,x,y,maxWidth,lineHeight,maxLines){
